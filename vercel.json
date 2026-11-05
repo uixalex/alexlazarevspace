@@ -1,0 +1,13 @@
+{
+  "redirects": [
+    { "source": "/case-study-rello.html", "destination": "/rello.html", "permanent": true },
+    { "source": "/case-study-awaken180.html", "destination": "/awaken180.html", "permanent": true },
+    { "source": "/case-study-agenture.html", "destination": "/agenture.html", "permanent": true },
+    { "source": "/case-study-moke.html", "destination": "/moke.html", "permanent": true },
+    { "source": "/case-study-moving-portal.html", "destination": "/moving-portal.html", "permanent": true },
+    { "source": "/case-study-feelit.html", "destination": "/work.html", "permanent": true },
+    { "source": "/case-study-quackables.html", "destination": "/v1/case-study-quackables.html", "permanent": true },
+    { "source": "/lab.html", "destination": "/v1/lab.html", "permanent": true },
+    { "source": "/playground.html", "destination": "/v1/playground.html", "permanent": true }
+  ]
+}

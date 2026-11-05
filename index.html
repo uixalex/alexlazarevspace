@@ -1,104 +1,163 @@
 <!DOCTYPE html>
-<html lang="sr">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="UI/UX & product designer focused on creativity and simplicity, turning complex ideas into clear, usable products.">
+<title>Alex, Product Designer</title>
+<meta name="description" content="Product designer making complex, multi-step products feel simple. Case studies in proptech, health and B2B SaaS.">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/favicon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Alex">
-<meta property="og:title" content="Alex, UI/UX & Product Designer">
-<meta property="og:description" content="UI/UX & product designer focused on creativity and simplicity, turning complex ideas into clear, usable products.">
+<meta property="og:title" content="Alex, Product Designer">
+<meta property="og:description" content="Product designer making complex, multi-step products feel simple. Case studies in proptech, health and B2B SaaS.">
 <meta property="og:url" content="https://alexlazarev.space/">
 <meta property="og:image" content="https://alexlazarev.space/assets/og-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Alex, Product and web design for teams that value creativity and simplicity.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Alex, UI/UX & Product Designer">
-<meta name="twitter:description" content="UI/UX & product designer focused on creativity and simplicity, turning complex ideas into clear, usable products.">
-<meta name="twitter:image" content="https://alexlazarev.space/assets/og-image.png">
-<title>Alex, UI/UX & Product Designer</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="p.css">
 <script>document.documentElement.classList.add('js');</script>
 </head>
-<body class="t">
+<body>
 
-<div class="cursor" aria-hidden="true"></div>
-<div class="grain" aria-hidden="true"></div>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a href="index.html" class="nav-logo"><img src="assets/logo-11.png" alt="Alex"></a>
+    <nav class="nav-links">
+      <a href="work.html">Work</a>
+      <a href="about.html">About</a>
+      <a href="https://calendar.app.google/RJrpbeE9GZRz7fCt5" target="_blank" rel="noopener" class="btn sm">Book a call</a>
+    </nav>
+  </div>
+</header>
 
-<main class="screen">
-
-  <!-- NAV -->
-  <nav class="tnav mono">
-    <a href="index.html" class="mark rv"><img src="assets/logo-11.png" alt="Alex"></a>
-    <div class="tnav-links rv">
-      <a href="work.html" data-scramble>WORK</a>
-      <a href="lab.html" data-scramble>LAB</a>
-      <a href="https://calendar.app.google/RJrpbeE9GZRz7fCt5" target="_blank" rel="noopener" data-scramble>CONTACT</a>
+<main class="wrap">
+  <section class="hero">
+    <div>
+      <h1 class="rv" style="margin-top:0">I make complex products <em>feel simple.</em></h1>
+      <p class="hero-sub rv">I’m Alex. I design apps and platforms where many people, steps and documents have to move together: property chains, health programs, marketing operations. I map the whole journey first, then design the system that makes it clear.</p>
+      <div class="hero-cta rv">
+        <a href="#work" class="btn">View case studies <i>&darr;</i></a>
+        <a href="https://calendar.app.google/RJrpbeE9GZRz7fCt5" target="_blank" rel="noopener" class="btn ghost">Book a call</a>
+      </div>
     </div>
-  </nav>
-
-  <!-- HERO -->
-  <header class="hero">
-    <h1 class="big">
-      <span class="line"><span>Product and web</span></span>
-      <span class="line"><span>designer</span></span>
-    </h1>
-  </header>
-
-  <!-- INTRO -->
-  <section class="mid">
-    <p class="intro mono rv">I AM ALEX, A PRODUCT AND WEB DESIGNER WITH 6+ YEARS OF EXPERIENCE. I SIMPLIFY COMPLEXITY INTO CLEAR, USABLE PRODUCTS WITH A STRONG BRAND DIRECTION.</p>
-    <dl class="cv mono rv">
-      <div><dt>NOW</dt><dd>FOUNDER @ HIPSPACE</dd></div>
-      <div><dt>BEFORE</dt><dd>JS GURU<br>RHAPSODY MEDIA<br>TWO DOTTS</dd></div>
-    </dl>
-    <figure class="photo">
-      <img src="assets/alex-portrait.jpg" alt="Alex" fetchpriority="high">
-    </figure>
+    <figure class="hero-photo rv"><img src="assets/alex-portrait.jpg" alt="Alex" fetchpriority="high"></figure>
   </section>
 
-  <!-- WORK -->
-  <section id="work" class="work">
-    <div class="work-head">
-      <h2 class="rv">WORK</h2>
-      <a href="work.html" class="more mono rv"><span data-scramble>MORE WORK</span> <i>&rarr;</i></a>
+  <div class="trust rv">
+    <span class="label">Experience</span>
+    <span>Hipspace (founder)</span>
+    <span>JS Guru</span>
+    <span>Rhapsody Media</span>
+    <span>Two Dotts</span>
+  </div>
+
+  <section id="work" class="sec">
+    <div class="sec-head rv">
+      <div>
+        <span class="label">Selected work</span>
+        <h2>Case studies</h2>
+      </div>
+      <p>Three products end to end: the problem, the decisions I made and why, and what shipped.</p>
     </div>
-    <div class="grid">
-      <a href="case-study-rello.html" class="card">
-        <div class="card-img"><img src="assets/rello-phone.jpg" alt="Rello" decoding="async"></div>
-        <div class="card-meta mono"><span>RELLO</span><span>PRODUCT</span></div>
-      </a>
-      <a href="case-study-moke.html" class="card">
-        <div class="card-img"><img src="assets/moke-cover.jpg" alt="Moke" decoding="async"></div>
-        <div class="card-meta mono"><span>MOKE</span><span>WEB</span></div>
-      </a>
-      <a href="case-study-awaken180.html" class="card">
-        <div class="card-img"><img src="assets/project-awaken180.webp" alt="Awaken180" decoding="async"></div>
-        <div class="card-meta mono"><span>AWAKEN180</span><span>PRODUCT</span></div>
-      </a>
-      <a href="case-study-moving-portal.html" class="card">
-        <div class="card-img"><img src="assets/moving-portal.jpg" alt="The Moving Portal" decoding="async"></div>
-        <div class="card-meta mono"><span>MOVING PORTAL</span><span>WEB</span></div>
-      </a>
+    <div class="cases">
+    <a href="rello.html" class="case rv">
+      <div class="case-img"><img src="assets/rello-phone.jpg" alt="Rello" loading="lazy" decoding="async"></div>
+      <div class="case-body">
+        <div class="label"><span>01</span><span>Proptech · iOS + Web</span></div>
+        <h3>Rello</h3>
+        <p>Turning a fragmented property sale into one chain that clients, agents and lawyers can all follow, from quote to exchange.</p>
+        <div class="tags"><span class="tag">UI/UX &amp; Product Designer</span><span class="tag">iOS + Web</span><span class="tag">20 weeks</span></div>
+        <span class="link-arrow">Read case study <span>&rarr;</span></span>
+      </div>
+    </a>
+    <a href="awaken180.html" class="case rv">
+      <div class="case-img"><img src="assets/project-awaken180.webp" alt="Awaken180°" loading="lazy" decoding="async"></div>
+      <div class="case-body">
+        <div class="label"><span>02</span><span>Health · Mobile app</span></div>
+        <h3>Awaken180°</h3>
+        <p>Rebuilding a bare-bones coaching app into a daily companion clients actually want to open.</p>
+        <div class="tags"><span class="tag">Lead designer</span><span class="tag">Mobile app</span><span class="tag">12 weeks</span></div>
+        <span class="link-arrow">Read case study <span>&rarr;</span></span>
+      </div>
+    </a>
+    <a href="agenture.html" class="case rv">
+      <div class="case-img"><img src="assets/project-agenture.webp" alt="Agenture" loading="lazy" decoding="async"></div>
+      <div class="case-body">
+        <div class="label"><span>03</span><span>B2B SaaS · Web app</span></div>
+        <h3>Agenture</h3>
+        <p>Keeping a dense marketing platform calm: campaigns, deliverables, finance and social in one workspace.</p>
+        <div class="tags"><span class="tag">Product Designer</span><span class="tag">Web app</span><span class="tag">10 months</span></div>
+        <span class="link-arrow">Read case study <span>&rarr;</span></span>
+      </div>
+    </a>
     </div>
   </section>
 
-  <!-- FOOTER LINE -->
-  <footer class="foot mono">
-    <span class="rv">&copy; 2026 ALEX</span>
-    <a class="rv" href="mailto:lazarevicale@gmail.com" data-scramble>EMAIL</a>
-    <a class="rv" href="https://www.linkedin.com/in/alexlazarevic/" target="_blank" rel="noopener" data-scramble>LINKEDIN</a>
-    <a class="rv" href="https://dribbble.com/aleksandralazarevic" target="_blank" rel="noopener" data-scramble>DRIBBBLE</a>
+  <section class="sec">
+    <div class="sec-head rv">
+      <div>
+        <span class="label">Process</span>
+        <h2>How I work</h2>
+      </div>
+    </div>
+    <div class="steps">
+      <div class="step rv"><span class="label">01</span><h3>Map the journey first</h3><p>Before any screens, I map every step, person and handoff to find where people get lost or give up.</p></div>
+      <div class="step rv"><span class="label">02</span><h3>Design the system</h3><p>Components and patterns that work across app, web and marketing, so the product feels like one thing.</p></div>
+      <div class="step rv"><span class="label">03</span><h3>Clarity over density</h3><p>Show the next action, tuck the rest away. Dense data gets calm through hierarchy and spacing.</p></div>
+      <div class="step rv"><span class="label">04</span><h3>Build it with the team</h3><p>I work closely with founders and developers and design for what can actually ship.</p></div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="sec-head rv">
+      <div>
+        <span class="label">Also</span>
+        <h2>Web &amp; brand</h2>
+      </div>
+      <a href="work.html" class="link-arrow">All work <span>&rarr;</span></a>
+    </div>
+    <div class="mini-grid">
+    <a href="moke.html" class="mini rv">
+      <div class="mini-img"><img src="assets/91249748-2232-4d6c-87d6-9d205dd153d3.jpg" alt="Moke" loading="lazy" decoding="async"></div>
+      <div class="mini-meta"><h3>Moke</h3><span class="label">Website</span></div>
+      <p>Website for a luxury EV brand that tripled qualified leads.</p>
+    </a>
+    <a href="moving-portal.html" class="mini rv">
+      <div class="mini-img"><img src="assets/moving-portal.jpg" alt="The Moving Portal" loading="lazy" decoding="async"></div>
+      <div class="mini-meta"><h3>The Moving Portal</h3><span class="label">Brand + Web</span></div>
+      <p>Brand and site for a RICS survey booking platform, from zero.</p>
+    </a>
+    <a href="https://ooej.org/" target="_blank" rel="noopener" class="mini rv">
+      <div class="mini-img"><img src="assets/ooj.jpg" alt="Ordinary Objects" loading="lazy" decoding="async"></div>
+      <div class="mini-meta"><h3>Ordinary Objects <span class="label">&nearr;</span></h3><span class="label">Website</span></div>
+      <p>Storytelling site where everyday objects carry people’s stories.</p>
+    </a>
+    </div>
+  </section>
+
+  <section class="cta rv">
+    <div>
+      <h2>Got a product that feels more complicated than it should?</h2>
+      <p>I help teams turn messy, multi-step flows into products people understand. Let's talk about yours.</p>
+    </div>
+    <div class="cta-actions">
+      <a href="https://calendar.app.google/RJrpbeE9GZRz7fCt5" target="_blank" rel="noopener" class="btn">Book a call <i>&nearr;</i></a>
+      <a href="mailto:lazarevicale@gmail.com" class="btn ghost">Email me</a>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <span>&copy; 2026 Alex &middot; Product designer</span>
+    <nav>
+      <a href="mailto:lazarevicale@gmail.com">Email</a>
+      <a href="https://www.linkedin.com/in/alexlazarevic/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://dribbble.com/aleksandralazarevic" target="_blank" rel="noopener">Dribbble</a>
+    </nav>
   </footer>
-
 </main>
-
-<script src="site.js"></script>
+<script src="p.js"></script>
 </body>
 </html>
