@@ -107,6 +107,7 @@ h1, h2, h3, h4, p { margin: 0; }
 
 /* ---------- SMALL CARDS (web & brand) ---------- */
 .mini-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.mini-grid.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .mini { display: block; }
 .mini-img { border-radius: var(--radius); overflow: hidden; background: var(--card); aspect-ratio: 4 / 3; }
 .mini-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 1s var(--ease); }
@@ -277,7 +278,7 @@ h1, h2, h3, h4, p { margin: 0; }
   .sec { padding-top: 80px; }
   .sec-head { flex-direction: column; align-items: flex-start; }
   .case-body { padding: 24px; }
-  .mini-grid { grid-template-columns: 1fr; }
+  .mini-grid, .mini-grid.two { grid-template-columns: 1fr; }
   .steps { grid-template-columns: 1fr; }
   .step, .step + .step { padding: 24px 0 0; border-left: 0; }
   .step:nth-child(n+2) { margin-top: 0; border-top: 1px solid var(--line); margin-top: 24px; }
